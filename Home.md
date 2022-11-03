@@ -9,8 +9,8 @@ Let's Jump right into it:
 `</body>`
 
 ## Table of content
-[The Idea](https://github.com/schooldanlp6/wiki/wiki#how-i-came-to-the-idea-to-start-minecraft-modding)
-
+### [The Idea](https://github.com/schooldanlp6/wiki/wiki#how-i-came-to-the-idea-to-start-minecraft-modding)
+### 
 
 ## How I came to the Idea to start minecraft modding
 
