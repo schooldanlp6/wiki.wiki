@@ -10,7 +10,7 @@ Let's Jump right into it:
 
 ## Table of content
 ### [The Idea](https://github.com/schooldanlp6/wiki/wiki#how-i-came-to-the-idea-to-start-minecraft-modding)
-### 
+### [What  t h i s  is](https://github.com/schooldanlp6/wiki/wiki#what-is-this-all-about)
 
 ## How I came to the Idea to start minecraft modding
 
