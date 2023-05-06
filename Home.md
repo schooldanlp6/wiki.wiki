@@ -18,9 +18,14 @@ Let's Jump right into it:
 Side Note I really like open source that's why I am uploading all my finished work to github (there are some private repos that will be public when finished)
 
 ## How I came to the Idea to start minecraft modding
+I really liked playing Minecraft and there was this point I just put the game away - searched for better games - played other games - found Minecraft bedrock again laying in the shelf and this was quite a while ago since I thought playing new games. Back then I used to play Bedrock on my PSVita. ’’Yes just dont ask y’’ ... Well one Day I also got a PC ’’Yes that's not nice as well but’’ pirated Minecraft Java. And this was also before Microsoft melted Java and Bedrock into a bundle. I felt bad enough to buy two accounts one of them you know as fml6. I was so happy playing various mods (the first were Mr.Crayfishs Device Mod... credits at that point some security craft mods all for 1.12.2 and the create mod for 1.14)
+Then I thought about why not creating my own mod which wasn't that long ago and here I am creating mods coding and just making some utilities free and open to use.
 
 ## What is this all about
 
 ## How to navigate here
+You have sections e.g. Mods --- Linux Tweaks and so on.
+If you wanna navigate for a special thing search for the category (like mods or sth) and then find your mod in the table of content
+
 
 ## Links to the pages
