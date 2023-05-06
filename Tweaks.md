@@ -3,7 +3,7 @@
 some small Linux tweaks I just like to use as daily usage tools bc if you have Linux and doing eveything manually you are bit ****** ... sorry for that. Well here are some Projects to make your live easier:
 
 # Table of contents:
-
+[Nvidinux](https://github.com/schooldanlp6/wiki/wiki/Tweaks#nvidinux)
 
 ## Nvidinux
 
