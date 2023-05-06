@@ -14,6 +14,8 @@ Let's Jump right into it:
 ### [navigation](https://github.com/schooldanlp6/wiki/wiki#what-is-this-all-about)
 ### [links](https://github.com/schooldanlp6/wiki/wiki#what-is-this-all-about)
 
+### side note:
+Side Note I really like open source that's why I am uploading all my finished work to github (there are some private repos that will be public when finished)
 
 ## How I came to the Idea to start minecraft modding
 
