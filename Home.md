@@ -29,6 +29,8 @@ also here are some usefull links:
 
 [A URL Shortener](nlsn.cf/249)
 
+[Come to Mastodon](nlsn.cf/253) --- Not Sponsored
+
 
 ## How I came to the Idea to start minecraft modding
 I really liked playing Minecraft and there was this point I just put the game away - searched for better games - played other games - found Minecraft bedrock again laying in the shelf and this was quite a while ago since I thought playing new games. Back then I used to play Bedrock on my PSVita. ’’Yes just dont ask y’’ ... Well one Day I also got a PC ’’Yes that's not nice as well but’’ pirated Minecraft Java. And this was also before Microsoft melted Java and Bedrock into a bundle. I felt bad enough to buy two accounts one of them you know as fml6. I was so happy playing various mods (the first were Mr.Crayfishs Device Mod... credits at that point some security craft mods all for 1.12.2 and the create mod for 1.14)
