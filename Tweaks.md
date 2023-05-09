@@ -21,4 +21,4 @@ some small Linux tweaks I just like to use as daily usage tools bc if you have L
 
 
 ## SBPM (SimpleBinaryPackageManager)
-
+[SBPM](https://github.com/schooldanlp6/SimpleBinaryPackageManager6) is a simple package manager to use binary files only that will be managed by it
