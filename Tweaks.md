@@ -4,7 +4,9 @@ some small Linux tweaks I just like to use as daily usage tools bc if you have L
 
 # Table of contents:
 [Nvidinux](https://github.com/schooldanlp6/wiki/wiki/Tweaks#nvidinux)
+
 [SBPM](https://github.com/schooldanlp6/wiki/wiki/Tweaks#sbpm-simplebinarypackagemanager)
+
 
 ## Nvidinux
 
