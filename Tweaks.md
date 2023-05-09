@@ -3,14 +3,21 @@
 some small Linux tweaks I just like to use as daily usage tools bc if you have Linux and doing eveything manually you are bit ****** ... sorry for that. Well here are some Projects to make your live easier:
 
 # Table of contents:
+
 [Nvidinux](https://github.com/schooldanlp6/wiki/wiki/Tweaks#nvidinux)
 
+
 [SBPM](https://github.com/schooldanlp6/wiki/wiki/Tweaks#sbpm-simplebinarypackagemanager)
+
+
+(nothing)
+
 
 
 ## Nvidinux
 
 [Nvidinux](https://github.com/schooldanlp6/Nvidinux), which provides you the ability to mount 2 usb ports of your choice and 1 nvidia card (drm/1) to a 2nd seat to make a multiseat configuration in 2secs. (if any problems just commit to the project)
+
 
 
 ## SBPM (SimpleBinaryPackageManager)
