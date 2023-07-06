@@ -19,17 +19,19 @@ Side Note I really like open source that's why I am uploading all my finished wo
 
 also here are some usefull links:
 
-[My own Website](nlsn.cf/248)
+[My own Website](https://nlsn.cf/248)
 
-[A scratch Project WiP](nlsn.cf/250)
+[A scratch Project WiP](https://nlsn.cf/250)
 
-[Website of the Wiki](nlsn.cf/252)
+[Website of the Wiki](https://nlsn.cf/252)
 
-[My Github Profile](nlsn.cf/251)
+[My Github Profile](https://nlsn.cf/251)
 
-[A URL Shortener](nlsn.cf/249)
+[A URL Shortener](https://nlsn.cf/249)
 
-[Come to Mastodon](nlsn.cf/253) --- Not Sponsored
+[Some of my code dumps for command line](https://github.com/schooldanlp6/codedumps6/tree/main)
+
+[Come to Mastodon](https://nlsn.cf/253) --- Not Sponsored
 
 
 ## How I came to the Idea to start minecraft modding
