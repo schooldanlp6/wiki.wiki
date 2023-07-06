@@ -10,7 +10,7 @@ some small Linux tweaks I just like to use as daily usage tools bc if you have L
 [SBPM](https://github.com/schooldanlp6/wiki/wiki/Tweaks#sbpm-simplebinarypackagemanager)
 
 
-[Codedumps]()
+[Codedumps](https://github.com/schooldanlp6/codedumps6/tree/main)
 
 
 (nothing)
@@ -29,3 +29,5 @@ some small Linux tweaks I just like to use as daily usage tools bc if you have L
 ### Docs
 ### Download
 
+## Code dumps
+Well thats obvious just some dumped code that I use in my terminal
