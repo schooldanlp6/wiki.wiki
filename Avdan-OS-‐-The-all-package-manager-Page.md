@@ -54,6 +54,8 @@ No logs
 a.0.0
 Setup of reademe.md
 
+Added Core functions ![Static Badge](https://img.shields.io/badge/build-passing-red) (and I think this is interesting to see
+
 
 ### Credits for provided Wallpapers:
 
