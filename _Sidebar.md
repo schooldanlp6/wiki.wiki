@@ -3,7 +3,7 @@
 ## be a part of my organisation: school.danlp6@outlook.de
 # [Mods](https://github.com/schooldanlp6/wiki/wiki/Mods)
 # [Linux Tweaks](https://github.com/schooldanlp6/wiki/wiki/Tweaks)
-# Apps
+# [Apps](https://github.com/schooldanlp6/wiki/wiki/Apps)
 # Other Projects
 #
 #
